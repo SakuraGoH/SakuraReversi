@@ -1,0 +1,23 @@
+# binaries
+*.exe
+*.o
+*.obj
+
+# weights / models
+*.srw
+*.sre
+*.bin
+models/
+data/
+
+# training outputs
+work*/
+records/
+*.log
+*.pid
+__pycache__/
+*.pyc
+
+# editors
+.vscode/
+.idea/
